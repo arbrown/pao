@@ -857,6 +857,7 @@ func (g *Game) tryMove(pc command.PlayerCommand) bool {
 		}
 		move.sourcePiece = piece
 		move.targetPiece = piece
+		g.lastDead = ""
 
 		g.lastMove = nil
 		g.lastMove = append(g.lastMove, move.source)
